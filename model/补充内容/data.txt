@@ -1,0 +1,15 @@
+185,75,male
+175,63,male
+170,55,male
+165,50,female
+160,46,female
+178,63,male
+174,55,female
+169,49,female
+153,45,female
+187,78,male
+190,80,male
+158,45,female
+163,55,male
+164,52,female
+174,59,male
